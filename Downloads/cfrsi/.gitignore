@@ -1,0 +1,11 @@
+.env
+.venv
+template.json
+char_history.txt
+.venv/
+__pycache__/
+.env
+*.pyc
+dl-curriculum.pdf
+cricket.txt
+Books
